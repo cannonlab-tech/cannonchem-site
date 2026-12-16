@@ -6,7 +6,7 @@
 #   in its two places, and set  page: /people/students/jane-doe.html
 #
 # OPTIONAL FIELDS (leave out any you don't want shown):
-#   major, photo, pronouns, joined (e.g. Summer 2025), project (one line
+#   major, photo, pronouns, joined (shown as "Member since", e.g. Summer 2025), project (one line
 #   about the research), awards, linkedin (full URL), orcid (just the iD)
 #   Photos go in assets/people/ (square, at least 600x600 px), e.g.
 #     photo: /assets/people/kyle-share.jpg
@@ -32,6 +32,7 @@
   role: undergraduate
   status: current
   year: 2027
+  joined: Spring 2024
   major: Biochemistry and Kinesiology
   page: /people/students/kyle-share.html
 
@@ -39,6 +40,7 @@
   role: undergraduate
   status: current
   year: 2027
+  joined: Spring 2025
   major: Chemistry
   page: /people/students/ben-rachel-gross.html
 
@@ -46,6 +48,7 @@
   role: undergraduate
   status: current
   year: 2027
+  joined: Spring 2025
   major: Biochemistry
   page: /people/students/ozan-topalan.html
 
@@ -53,6 +56,7 @@
   role: undergraduate
   status: current
   year: 2027
+  joined: Spring 2025
   major: Biochemistry
   page: /people/students/oakley-cook.html
 
@@ -60,6 +64,7 @@
   role: undergraduate
   status: current
   year: 2027
+  joined: Spring 2025
   major: Urban & Environmental Policy
   page: /people/students/ixchel-hernandez.html
 
@@ -67,6 +72,7 @@
   role: undergraduate
   status: current
   year: 2027
+  joined: Spring 2026
   major: Psychology
   page: /people/students/julie-wang.html
 
@@ -74,6 +80,7 @@
   role: undergraduate
   status: current
   year: 2028
+  joined: Summer 2025
   major: Cognitive Science
   page: /people/students/madeline-fernandez.html
 
@@ -81,6 +88,7 @@
   role: undergraduate
   status: current
   year: 2028
+  joined: Fall 2025
   major: Biochemistry
   page: /people/students/sua-kim.html
 
@@ -88,6 +96,7 @@
   role: undergraduate
   status: current
   year: 2028
+  joined: Fall 2025
   major: Chemistry
   page: /people/students/jack-yurich.html
 
@@ -95,6 +104,7 @@
   role: undergraduate
   status: current
   year: 2028
+  joined: Spring 2026
   major: Chemistry
   page: /people/students/amelia-vena.html
 
@@ -102,6 +112,7 @@
   role: undergraduate
   status: current
   year: 2028
+  joined: Fall 2026
   major: Chemistry
   page: /people/students/chris-sung.html
 
@@ -109,6 +120,7 @@
   role: undergraduate
   status: current
   year: 2028
+  joined: Fall 2026
   major: Chemistry
   page: /people/students/vivien-mcamis.html
 
@@ -116,18 +128,21 @@
   role: undergraduate
   status: current
   year: 2029
+  joined: Spring 2026
   page: /people/students/siena-kraft.html
 
 - name: Isaac Wright
   role: undergraduate
   status: current
   year: 2029
+  joined: Spring 2026
   page: /people/students/isaac-wright.html
 
 - name: Tyler Leung
   role: undergraduate
   status: current
   year: 2029
+  joined: Fall 2026
   page: /people/students/tyler-leung.html
 
 # ---------- ALUMNI (newest first) ----------
