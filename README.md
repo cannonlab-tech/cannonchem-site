@@ -40,8 +40,8 @@ The homepage shows the three newest posts, and the News page lists them all. For
 
 Everyone is in [`people.yml`](people.yml). The comments at the top of that file explain the format.
 
-- **New student:** copy a block, paste it in the current-members section, and edit it.
-- **Graduation:** change `status: current` to `status: alumni` and add a line like `next: PhD in Chemistry, UC Berkeley`. The person moves from the People page to the Alumni page.
+- **New student:** just add them to `people.yml` (copy any student's entry). When you commit, the website build creates their profile page in `people/students/`, adds the `page:` line for you, and links their card. The student can then fill in their bio as above.
+**Graduation:** change `status: current` to `status: alumni` and add a line like `next: PhD in Chemistry, UC Berkeley`. The person moves from the People page to the Alumni page.
 - **Photos (optional):** upload a square photo to `assets/people/` and add `photo: /assets/people/name.jpg`. People without a photo get their initials.
 
 ### Publications

@@ -1,9 +1,8 @@
 # People in the Cannon Lab.
 #
 # ADD A STUDENT: copy one block (from "- name:" down to the blank line),
-#   paste it in the CURRENT section, and edit it. For a profile page, also copy
-#   a file in people/students/, rename it (e.g. jane-doe.qmd), change the name
-#   in its two places, and set  page: /people/students/jane-doe.html
+#   paste it in the CURRENT section, and edit it. Leave out the page: line;
+#   the website build creates the student's profile page and adds it for you.
 #
 # OPTIONAL FIELDS (leave out any you don't want shown):
 #   major, photo, pronouns, joined (shown as "Member since", e.g. Summer 2025), project (one line
