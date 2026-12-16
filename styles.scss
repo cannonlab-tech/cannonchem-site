@@ -62,6 +62,13 @@ h1.title, .quarto-title h1 { letter-spacing: -0.01em; }
 .pub-year { font-size: 22px; margin: 32px 0 12px; border: 0; }
 
 /* ---------- people ---------- */
+.person { position: relative; }
+.person .p-name a { color: inherit; text-decoration: none; }
+.person.has-page:hover { border-color: $accent; }
+.profile { display: flex; gap: 32px; align-items: flex-start; flex-wrap: wrap; margin: 8px 0 28px; }
+.profile-photo { flex: 0 0 240px; width: 240px; height: 240px; border-radius: 16px; overflow: hidden; background: #EDEAE3; display: flex; align-items: center; justify-content: center;
+  img { width: 100%; height: 100%; object-fit: cover; } span { font-family: $headings-font-family; font-size: 64px; font-weight: 600; color: $ink; } }
+.profile-details { flex: 1 1 280px; dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 0 0 12px; } dt { font-weight: 600; color: $muted; font-size: 14px; } dd { margin: 0; } .profile-back { font-size: 14px; margin-top: 16px; } }
 .person-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
 .person { background: #fff; border: 1px solid $line; border-radius: 12px; padding: 18px; display: flex; gap: 14px; align-items: center;
   .avatar { flex: 0 0 52px; width: 52px; height: 52px; border-radius: 50%; background: #EDEAE3; color: $ink; display: flex; align-items: center; justify-content: center; font-weight: 600; font-family: $headings-font-family; overflow: hidden; img { width: 100%; height: 100%; object-fit: cover; } }

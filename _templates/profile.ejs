@@ -1,0 +1,27 @@
+<%
+const p = items[0] || {};
+const initials = (n) => (n || '').split(' ').filter(Boolean).map(w => w[0]).slice(0,2).join('');
+const roles = {undergraduate: 'Undergraduate researcher', graduate: 'Graduate researcher', postdoc: 'Postdoctoral researcher', staff: 'Research staff'};
+const rows = [];
+if (p.pronouns) rows.push(['Pronouns', p.pronouns]);
+if (p.major) rows.push(['Major', p.major]);
+if (p.year) rows.push(['Class of', p.year]);
+if (p.role) rows.push(['Role', roles[p.role] || p.role]);
+if (p.joined) rows.push(['In the lab since', p.joined]);
+if (p.project) rows.push(['Research', p.project]);
+if (p.awards) rows.push(['Awards', p.awards]);
+const links = [];
+if (p.email) links.push(`<a href="mailto:${p.email}">Email</a>`);
+if (p.linkedin) links.push(`<a href="${p.linkedin}">LinkedIn</a>`);
+if (p.orcid) links.push(`<a href="https://orcid.org/${p.orcid}">ORCID</a>`);
+%>
+<div class="profile" <%= metadataAttrs(p) %>>
+<div class="profile-photo"><% if (p.photo) { %><img src="<%- p.photo %>" alt="<%- p.name %>"><% } else { %><span><%= initials(p.name) %></span><% } %></div>
+<div class="profile-details">
+<dl>
+<% for (const [k, v] of rows) { %><dt><%- k %></dt><dd><%- v %></dd><% } %>
+</dl>
+<% if (links.length) { %><p class="profile-links"><%= links.join(' · ') %></p><% } %>
+<p class="profile-back"><a href="/people/">← All lab members</a></p>
+</div>
+</div>

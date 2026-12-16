@@ -71,7 +71,28 @@ The large homepage photo is picked at random from [`hero.yml`](hero.yml). To add
 
 ## Letting students help
 
-Add students as collaborators (**Settings → Collaborators**). Ask them to choose **Create a new branch and start a pull request** when they commit. Their change then waits for your review, and nothing goes live until you merge it. Every past version of every file is kept in the history, so any mistake can be undone.
+The repository is public, so students **don't need to be added as collaborators**. A student with a free GitHub account can propose a change to any file. GitHub copies the repository to their account and opens a pull request for you to review, and nothing goes live until you merge it. That is the safest route: a collaborator could commit straight to `main` by mistake. Every past version of every file is kept in the history, so any mistake can be undone.
+
+### Student profile pages (headshot, details, bio)
+
+Every current student has a profile page, `people/students/<first-last>.qmd`, linked from their card on the People page. A student fills it in like this:
+
+1. Open `people/students/<their-name>.qmd` on GitHub and click the pencil icon. Replace the comment block (between `<!--` and `-->`) with a 3–5 sentence bio. Click **Commit changes…** → **Propose changes**.
+2. In their proposed change, upload a square headshot (at least 600×600 px, JPG): **Add file → Upload files**, into `assets/people/`, named `<first-last>.jpg`.
+3. In `people.yml`, under their own entry, add any of these optional lines:
+   ```yaml
+     photo: /assets/people/first-last.jpg
+     pronouns: she/her
+     joined: Summer 2025
+     project: One line about their research
+     linkedin: https://www.linkedin.com/in/...
+   ```
+4. Click **Create pull request**. You'll see it under the **Pull requests** tab. Check the green tick (the site built), read the change, and click **Merge**.
+
+A missing photo shows the student's initials, and a missing bio just leaves the space empty, so an unfinished profile still looks fine.
+
+**New student:** add them to `people.yml` with a `page:` line, copy any file in `people/students/`, rename it, and change the name in its two places.
+**Graduation:** set `status: alumni` and add a `next:` line. Their card leaves the People page; the profile page stays online but is no longer linked.
 
 ## Previewing on your own computer (optional)
 

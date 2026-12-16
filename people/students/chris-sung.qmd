@@ -1,0 +1,19 @@
+---
+title: "Chris Sung"
+listing:
+  id: profile
+  contents: ../../people.yml
+  template: ../../_templates/profile.ejs
+  include:
+    name: "Chris Sung"
+---
+
+::: {#profile}
+:::
+
+<!--
+  BIO: replace this comment with 3 to 5 sentences about yourself, written in
+  the first or third person. For example: where you're from, what you work on
+  in the lab, what you enjoy outside it, and your plans after Oxy.
+  Photo, major, class year and the other details live in people.yml.
+-->

@@ -1,9 +1,16 @@
 # People in the Cannon Lab.
 #
 # ADD A STUDENT: copy one block (from "- name:" down to the blank line),
-#   paste it in the CURRENT section, and edit it. Optional fields: major, photo.
-#   Photos go in assets/people/ (square, about 600x600 px), e.g.
-#     photo: /assets/people/kenneth-huang.jpg
+#   paste it in the CURRENT section, and edit it. For a profile page, also copy
+#   a file in people/students/, rename it (e.g. jane-doe.qmd), change the name
+#   in its two places, and set  page: /people/students/jane-doe.html
+#
+# OPTIONAL FIELDS (leave out any you don't want shown):
+#   major, photo, pronouns, joined (e.g. Summer 2025), project (one line
+#   about the research), awards, linkedin (full URL), orcid (just the iD)
+#   Photos go in assets/people/ (square, at least 600x600 px), e.g.
+#     photo: /assets/people/kyle-share.jpg
+#   The student writes their own bio in their people/students/ file.
 #
 # GRADUATION: change  status: current  to  status: alumni  and, if you know
 #   it, add a line like   next: PhD in Chemistry, UC Berkeley
@@ -26,87 +33,102 @@
   status: current
   year: 2027
   major: Biochemistry and Kinesiology
+  page: /people/students/kyle-share.html
 
 - name: Ben Rachel Gross
   role: undergraduate
   status: current
   year: 2027
   major: Chemistry
+  page: /people/students/ben-rachel-gross.html
 
 - name: Ozan Topalan
   role: undergraduate
   status: current
   year: 2027
   major: Biochemistry
+  page: /people/students/ozan-topalan.html
 
 - name: Oakley Cook
   role: undergraduate
   status: current
   year: 2027
   major: Biochemistry
+  page: /people/students/oakley-cook.html
 
 - name: Ixchel Hernandez
   role: undergraduate
   status: current
   year: 2027
   major: Urban & Environmental Policy
+  page: /people/students/ixchel-hernandez.html
 
 - name: Julie Wang
   role: undergraduate
   status: current
   year: 2027
   major: Psychology
+  page: /people/students/julie-wang.html
 
 - name: Madeline Fernandez
   role: undergraduate
   status: current
   year: 2028
   major: Cognitive Science
+  page: /people/students/madeline-fernandez.html
 
 - name: Sua Kim
   role: undergraduate
   status: current
   year: 2028
   major: Biochemistry
+  page: /people/students/sua-kim.html
 
 - name: Jack Yurich
   role: undergraduate
   status: current
   year: 2028
   major: Chemistry
+  page: /people/students/jack-yurich.html
 
 - name: Amelia Vena
   role: undergraduate
   status: current
   year: 2028
   major: Chemistry
+  page: /people/students/amelia-vena.html
 
 - name: Chris Sung
   role: undergraduate
   status: current
   year: 2028
   major: Chemistry
+  page: /people/students/chris-sung.html
 
 - name: Vivien McAmis
   role: undergraduate
   status: current
   year: 2028
   major: Chemistry
+  page: /people/students/vivien-mcamis.html
 
 - name: Siena Kraft
   role: undergraduate
   status: current
   year: 2029
+  page: /people/students/siena-kraft.html
 
 - name: Isaac Wright
   role: undergraduate
   status: current
   year: 2029
+  page: /people/students/isaac-wright.html
 
 - name: Tyler Leung
   role: undergraduate
   status: current
   year: 2029
+  page: /people/students/tyler-leung.html
 
 # ---------- ALUMNI (newest first) ----------
 
