@@ -58,7 +58,16 @@ def main() -> int:
         if not page_file.exists():
             page_file.write_text(TEMPLATE.format(name=name.replace('"', '\\"')))
             changed.append(f"created {page_file.relative_to(ROOT)}")
-        if not person.get("page"):
+        expected = f"/people/students/{s}.html"
+        page = str(person.get("page") or "")
+        if page.startswith("/people/students/") and page != expected:
+            # entry was copied from another student: point it at this student's own page
+            block = re.compile(r"(^- name: [\"']?" + re.escape(name) + r"[\"']?[ \t]*\n(?:[ \t]+.*\n)*?)  page: .*\n", re.M)
+            text, n = block.subn(lambda m: m.group(1) + f"  page: {expected}\n", text, count=1)
+            if n:
+                changed.append(f"fixed the page link for {name} in people.yml")
+            continue
+        if not page:
             # add "page:" as the last line of this person's block in people.yml
             pattern = re.compile(
                 r"(^- name: [\"']?" + re.escape(name) + r"[\"']?[ \t]*\n(?:[ \t]+.*\n)*)", re.M
