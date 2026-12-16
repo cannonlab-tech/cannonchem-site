@@ -7,5 +7,5 @@ We are always looking for new students who are enthusiastic about research in or
 Cannon Lab students present their work at Occidental's Summer Research Conference, regional meetings such as SCCUR, and national meetings of the American Chemical Society. Many coauthor peer-reviewed papers; see our [publications](publications.qmd) (student coauthors are underlined) and [where our alumni are now](people/alumni.qmd).
 
 **Contact**  
-email: [jcannon@oxy.edu](mailto:jcannon@oxy.edu)
+Email: [jcannon@oxy.edu](mailto:jcannon@oxy.edu)  
 Office: Norris Chemistry 100
