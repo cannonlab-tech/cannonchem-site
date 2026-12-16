@@ -1,0 +1,11 @@
+---
+title: "Research"
+listing:
+  contents: "*.md"
+  template: ../_templates/research-cards.ejs
+  sort: "order"
+  fields: [title, description, image, image-alt, order]
+---
+
+Our group is generally interested in developing new methods for stereoselective and catalytic carbon–carbon bond formation. Some examples of active research areas in our group are described below.
+

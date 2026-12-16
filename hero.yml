@@ -1,0 +1,31 @@
+# Homepage hero photos. One is picked at random on every page load.
+# To add one: put the photo in assets/hero/ (landscape, about 1200 px wide),
+# then add a block below. "position" (optional) says which part of the photo
+# to keep when it is cropped to 4:3, e.g. "center 30%" keeps the upper part.
+
+- image: /assets/hero/hero-lab-1.jpg
+  alt: A student in goggles and gloves works at a fume hood
+  position: 40% center
+
+- image: /assets/hero/hero-lab-2.jpg
+  alt: Two students in lab coats discuss results in front of a chalkboard of structures
+
+- image: /assets/hero/hero-lab-3.jpg
+  alt: A student annotates an NMR spectrum at the bench
+  position: 70% center
+
+- image: /assets/hero/hero-lab-4.jpg
+  alt: A student pulls a glass capillary in the synthesis lab
+  position: center 30%
+
+- image: /assets/hero/hero-lab-5.jpg
+  alt: Two students set up an air-free reaction on a Schlenk line in a fume hood
+
+- image: /assets/hero/hero-lab-6.jpg
+  alt: Reaction mechanisms sketched in marker on a fume hood sash in front of glassware
+
+- image: /assets/hero/hero-lab-7.jpg
+  alt: Round-bottom flasks drying upside down on a wooden glassware rack
+
+- image: /assets/hero/hero-lab-8.jpg
+  alt: Frost crystals growing on the coils of a cold trap

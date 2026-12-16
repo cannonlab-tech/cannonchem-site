@@ -1,0 +1,10 @@
+<% const pics = items.map(i => ({src: i.image, alt: i.alt || '', pos: i.position || 'center'})); %>
+<img id="hero-img" src="<%- pics[0].src %>" alt="<%= pics[0].alt %>" style="object-position: <%- pics[0].pos %>">
+<script>
+(function () {
+  var pics = <%= JSON.stringify(pics) %>;
+  var p = pics[Math.floor(Math.random() * pics.length)];
+  var img = document.getElementById('hero-img');
+  img.src = p.src; img.alt = p.alt; img.style.objectPosition = p.pos;
+})();
+</script>

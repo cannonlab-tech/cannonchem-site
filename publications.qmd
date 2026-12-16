@@ -1,0 +1,16 @@
+---
+title: "Publications"
+aliases:
+  - /publications_old/
+  - /publications/
+listing:
+  - id: pubs
+    contents: publications.yml
+    template: _templates/pubs.ejs
+    sort: false
+---
+
+Occidental College undergraduate coauthors are underlined. This list updates automatically from ORCID.
+
+::: {#pubs}
+:::

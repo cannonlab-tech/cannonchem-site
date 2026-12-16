@@ -1,0 +1,37 @@
+# Every Monday, check ORCID for new papers and open a pull request that adds
+# them to publications.yml. Review the pull request (mark student coauthors),
+# then merge it to publish.
+name: Check ORCID for new publications
+
+on:
+  schedule:
+    - cron: "0 15 * * 1"   # Mondays, 7-8 AM Los Angeles time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python scripts/update_publications.py
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/new-publications
+          title: "New publications from ORCID"
+          commit-message: "Add new publications from ORCID"
+          body: |
+            The weekly ORCID check found new papers and added them to `publications.yml`.
+
+            Before merging, please check each new entry:
+            - fix the author list if needed and add `*` after corresponding authors
+            - list Occidental undergraduate coauthors under `students:` so they are underlined
+            - optionally add a graphical abstract in `assets/pubs/` and an `image:` line
+          delete-branch: true

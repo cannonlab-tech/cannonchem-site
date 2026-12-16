@@ -1,0 +1,9 @@
+<div class="list">
+<% for (const p of items) { %>
+<div class="pub" <%= metadataAttrs(p) %>>
+  <% if (p.image) { %><img src="<%- p.image %>" alt="Graphical abstract"><% } %>
+  <div class="pub-title"><%= p.title %></div>
+  <div class="pub-cite"><em><%= p.journal %></em> <strong><%= p.year %></strong><% if (p.doi) { %> · <a href="https://doi.org/<%- p.doi %>">DOI</a><% } %></div>
+</div>
+<% } %>
+</div>

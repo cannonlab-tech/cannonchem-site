@@ -1,0 +1,35 @@
+---
+title: "People"
+aliases:
+  - /the-group/
+listing:
+  - id: members
+    contents: ../people.yml
+    template: ../_templates/people-current.ejs
+    include:
+      status: current
+    sort: false
+    page-size: 500
+---
+
+::: {.pi-card}
+![](/assets/people/jeff-cannon.jpg){fig-alt="Jeff Cannon"}
+
+::: {}
+### [Jeff Cannon](jeff.qmd)
+Associate Professor of Chemistry  
+Biochemistry Advisory Committee, Occidental College  
+[jcannon@oxy.edu](mailto:jcannon@oxy.edu)
+:::
+:::
+
+![The Cannon Lab, Summer 2025](/assets/people/group-2025.jpg){fig-alt="The Cannon Lab group, Summer 2025" style="max-width: 720px; width: 100%; border-radius: 12px;"}
+
+## Current members
+
+::: {#members}
+:::
+
+## Alumni
+
+Forty-six Cannon Lab alumni since 2015, and where they went next: [see the full alumni list →](alumni.qmd)

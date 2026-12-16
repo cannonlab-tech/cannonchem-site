@@ -1,0 +1,18 @@
+---
+title: "Alumni"
+aliases:
+  - /past-members/
+listing:
+  - id: alumni
+    contents: ../people.yml
+    template: ../_templates/alumni.ejs
+    include:
+      status: alumni
+    sort: false
+    page-size: 500
+---
+
+Cannon Lab alumni and what they did next, newest first. Alumni: if your entry is out of date, [email Prof. Cannon](mailto:jcannon@oxy.edu).
+
+::: {#alumni}
+:::

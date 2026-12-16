@@ -1,0 +1,9 @@
+# Settings for the weekly publication check (scripts/update_publications.py).
+#
+# orcid: Prof. Cannon's ORCID iD, like 0000-0002-1825-0097.
+#        Until this is filled in, the weekly check does nothing.
+orcid: ""
+
+# DOIs on the ORCID record that should never be added to the website
+# (for example, conference abstracts or duplicates).
+ignore_dois: []

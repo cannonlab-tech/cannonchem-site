@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "**/*.qmd"
+    - "**/*.md"
+    - "!README.md"
+  resources:
+    - files/
+    - assets/
+    - CNAME
+
+website:
+  title: "The Cannon Lab"
+  description: "Organic chemistry research with undergraduates at Occidental College."
+  site-url: https://cannonchem.com
+  favicon: assets/favicon.png
+  page-navigation: false
+  navbar:
+    logo: assets/logo.png
+    logo-alt: "Cannon Lab flask logo"
+    title: "The Cannon Lab"
+    right:
+      - text: Research
+        href: research/index.qmd
+      - text: People
+        href: people/index.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: News
+        href: news/index.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Join the lab
+        href: join.qmd
+  page-footer:
+    left: |
+      **The Cannon Lab** · Department of Chemistry & Biochemistry  
+      Occidental College, 1600 Campus Rd. M-5, Los Angeles, CA 90041
+    right: |
+      [jcannon@oxy.edu](mailto:jcannon@oxy.edu)  
+      Supported by NIH NIGMS, NSF, Organic Syntheses and the Dreyfus Foundation
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    lang: en
+    link-external-newwindow: true

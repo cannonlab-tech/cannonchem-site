@@ -1,0 +1,8 @@
+<div class="alumni-list list">
+<% for (const p of items) { %>
+<div class="alum" <%= metadataAttrs(p) %>>
+  <div class="p-name"><strong><%= p.name %></strong><%= p.major ? `, ${p.major}` : '' %> ’<%= String(p.year).slice(-2) %></div>
+  <% if (p.next) { %><div class="p-meta"><%= p.next %></div><% } %>
+</div>
+<% } %>
+</div>

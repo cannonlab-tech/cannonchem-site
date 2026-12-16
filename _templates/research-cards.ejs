@@ -1,0 +1,8 @@
+<div class="card-grid list">
+<% for (const item of items) { %>
+<div class="r-card position-relative" <%= metadataAttrs(item) %>>
+  <% if (item.image) { %><div class="r-img"><img src="<%- item.image %>" alt="<%= item['image-alt'] || '' %>"></div><% } %>
+  <div class="r-body"><h3><a class="stretched-link" href="<%- item.path %>"><%= item.title %></a></h3><p><%= item.description %></p></div>
+</div>
+<% } %>
+</div>

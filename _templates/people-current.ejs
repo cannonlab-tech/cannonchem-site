@@ -1,0 +1,15 @@
+<%
+const order = ['pi','postdoc','staff','graduate','undergraduate'];
+const initials = (n) => n.split(' ').filter(Boolean).map(w => w[0]).slice(0,2).join('');
+const yy = (y) => y ? ` ’${String(y).slice(-2)}` : '';
+const people = items.filter(p => p.role !== 'pi').sort((a,b) => order.indexOf(a.role) - order.indexOf(b.role) || (a.name > b.name ? 1 : -1));
+%>
+<div class="person-grid list">
+<% for (const p of people) { %>
+<div class="person" <%= metadataAttrs(p) %>>
+  <div class="avatar"><% if (p.photo) { %><img src="<%- p.photo %>" alt=""><% } else { %><%= initials(p.name) %><% } %></div>
+  <div><div class="p-name"><%= p.name %><%= p.role === 'undergraduate' ? yy(p.year) : '' %></div>
+  <div class="p-meta"><%= p.title || p.major || '' %><% if (p.degree) { %><br><%= p.degree %><% } %></div></div>
+</div>
+<% } %>
+</div>

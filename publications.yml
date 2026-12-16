@@ -1,0 +1,167 @@
+# Cannon Lab publications, newest first.
+#
+# New papers are added automatically: a weekly job checks ORCID and opens a
+# pull request with any new entry (see scripts/update_publications.py).
+# You can also add one by hand: copy a block and edit it.
+#
+# Fields
+#   authors:   author list exactly as it should print. Put * after corresponding authors.
+#   students:  authors who were Occidental undergraduates (they are underlined).
+#              Spell each exactly as in the author list.
+#   section:   oxy (work at Occidental) or prior (graduate and postdoctoral work)
+#   image:     optional graphical abstract in assets/pubs/
+#   pages:     page range, article number, or "ASAP"
+
+- title: "A Mild and Chemoselective Photoredox-Catalyzed Reduction of Aromatic Ketones"
+  authors: "Chris Boeke, Aerin Mellott, Gahan Lahiri, Hin Yu Kenneth Huang, Jeffrey S. Cannon*"
+  students: ["Chris Boeke", "Aerin Mellott", "Gahan Lahiri", "Hin Yu Kenneth Huang"]
+  journal: "Tetrahedron Lett."
+  year: 2024
+  volume: "152"
+  pages: "155334"
+  doi: "10.1016/j.tetlet.2024.155334"
+  image: /assets/pubs/2024-tetlett.png
+  section: oxy
+
+- title: "Photoredox-catalyzed Oxidation of Anions for the Atom-Economical Hydro-, Amido-, and Dialkylation of Alkenes"
+  authors: "Katherine C. Forbes, Anne Marie Crooke, Yuri Lee, Masamu Kawada, Kian M. Shamskhou, Rachel A. Zhang, Jeffrey S. Cannon*"
+  students: ["Katherine C. Forbes", "Anne Marie Crooke", "Yuri Lee", "Masamu Kawada", "Kian M. Shamskhou", "Rachel A. Zhang"]
+  journal: "J. Org. Chem."
+  year: 2022
+  volume: "87"
+  pages: "3498"
+  doi: "10.1021/acs.joc.1c03055"
+  image: /assets/pubs/2022-joc.png
+  section: oxy
+
+- title: "Combined Enzyme- and Transition Metal-Catalyzed Strategy for the Enantioselective Syntheses of Nitrogen Heterocycles: (–)-Coniine, DAB-1, and Nectrisine"
+  authors: "Donald R. Deardorff, Scott W. Niman, Mark I. Paulsen, Anasheh Sookezian, Meghan E. Whalen, Christopher J. Finlayson, Collrane Frivold, Hilary C. Brown, Jeffrey S. Cannon*"
+  students: ["Scott W. Niman"]
+  journal: "ACS Omega"
+  year: 2020
+  volume: "5"
+  pages: "2005–2014"
+  doi: "10.1021/acsomega.9b03990"
+  image: /assets/pubs/2020-acsomega.jpg
+  section: oxy
+
+- title: "Discussion Addendum for Preparation of the COP Catalysts: [(S)-COP-OAc]₂, [(S)-COP-Cl]₂, and (S)-COP-hfacac"
+  authors: "Jeffrey S. Cannon*, Larry E. Overman*"
+  journal: "Org. Synth."
+  year: 2018
+  volume: "95"
+  pages: "500–511"
+  doi: "10.15227/orgsyn.095.0500"
+  section: oxy
+
+- title: "Diastereoselective Synthesis of Unnatural Amino Acids by Alkylation of α-tert-Butanesulfinamide Auxiliary-Bound Enolates"
+  authors: "Natalie C. Dwulet, Tina A. Zolfaghari, Molly L. Brown, Jeffrey S. Cannon*"
+  students: ["Natalie C. Dwulet", "Tina A. Zolfaghari", "Molly L. Brown"]
+  journal: "J. Org. Chem."
+  year: 2018
+  volume: "83"
+  pages: "11510–11518"
+  doi: "10.1021/acs.joc.8b01379"
+  image: /assets/pubs/2018-joc.jpg
+  section: oxy
+
+- title: "Dual Lewis Acid/Photoredox-Catalyzed Addition of Ketyl Radicals to Vinylogous Carbonates in the Synthesis of 2,6-Dioxabicyclo[3.3.0]octan-3-ones"
+  authors: "Nicholas J. Foy, Katherine C. Forbes, Anne Marie Crooke, Maxwell D. Gruber, Jeffrey S. Cannon*"
+  students: ["Nicholas J. Foy", "Katherine C. Forbes", "Anne Marie Crooke", "Maxwell D. Gruber"]
+  journal: "Org. Lett."
+  year: 2018
+  volume: "20"
+  pages: "5727–5731"
+  doi: "10.1021/acs.orglett.8b02442"
+  image: /assets/pubs/2018-orglett.jpg
+  section: oxy
+
+- title: "A Nitrone Dipolar Cycloaddition Strategy toward an Enantioselective Synthesis of Massadine"
+  authors: "Jeffrey S. Cannon*"
+  journal: "Org. Lett."
+  year: 2018
+  volume: "20"
+  pages: "3883–3887"
+  doi: "10.1021/acs.orglett.8b01464"
+  section: prior
+
+- title: "Palladium(II)-Catalyzed Enantioselective Reactions Using COP Catalysts"
+  authors: "Jeffrey S. Cannon*, Larry E. Overman*"
+  journal: "Acc. Chem. Res."
+  year: 2016
+  volume: "49"
+  pages: "2220–2231"
+  doi: "10.1021/acs.accounts.6b00398"
+  section: oxy
+
+- title: "Z-Selective Cross-Metathesis and Homodimerization of 3E-1,3-Dienes: Reaction Optimization, Computational Analysis, and Synthetic Applications"
+  authors: "Shao-Xiong Luo, Jeffrey S. Cannon, Buck L. H. Taylor, Keary M. Engle, K. N. Houk, Robert H. Grubbs"
+  journal: "J. Am. Chem. Soc."
+  year: 2016
+  volume: "138"
+  pages: "14039–14046"
+  doi: "10.1021/jacs.6b08387"
+  section: prior
+
+- title: "Carboxylate-Assisted C(sp³)–H Activation in Olefin Metathesis-Relevant Ruthenium Complexes"
+  authors: "Jeffrey S. Cannon, Lufeng Zou, Peng Liu, Yu Lan, Daniel J. O’Leary, K. N. Houk, Robert H. Grubbs"
+  journal: "J. Am. Chem. Soc."
+  year: 2014
+  volume: "136"
+  pages: "6733–6743"
+  doi: "10.1021/ja5021958"
+  section: prior
+
+- title: "Alkene Chemoselectivity in Ruthenium-Catalyzed Z-Selective Olefin Metathesis"
+  authors: "Jeffrey S. Cannon, Robert H. Grubbs"
+  journal: "Angew. Chem., Int. Ed."
+  year: 2013
+  volume: "52"
+  pages: "9001–9004"
+  doi: "10.1002/anie.201302724"
+  section: prior
+
+- title: "Palladium(II)-Catalyzed Enantioselective Synthesis of 2-Vinyl Oxygen Heterocycles"
+  authors: "Jeffrey S. Cannon, Angela C. Olson, Larry E. Overman"
+  journal: "J. Org. Chem."
+  year: 2012
+  volume: "77"
+  pages: "1961–1973"
+  doi: "10.1021/jo202553a"
+  section: prior
+
+- title: "Palladacyclic Imidazoline-Naphthalene Complexes: Synthesis and Catalytic Performance in Pd(II)-Catalyzed Enantioselective Reactions of Allylic Trichloroacetimidates"
+  authors: "Jeffrey S. Cannon, James H. Frederich, Larry E. Overman"
+  journal: "J. Org. Chem."
+  year: 2012
+  volume: "77"
+  pages: "1939–1951"
+  doi: "10.1021/jo2025724"
+  section: prior
+
+- title: "Is There No End to the Total Syntheses of Strychnine? Lessons to be Learned for Strategy and Tactics in Total Synthesis"
+  authors: "Jeffrey S. Cannon, Larry E. Overman"
+  journal: "Angew. Chem., Int. Ed."
+  year: 2012
+  volume: "51"
+  pages: "4288–4311"
+  doi: "10.1002/anie.201107385"
+  section: prior
+
+- title: "Catalytic Asymmetric Synthesis of Chiral Allylic Esters"
+  authors: "Jeffrey S. Cannon, Stefan F. Kirsch, Larry E. Overman"
+  journal: "J. Am. Chem. Soc."
+  year: 2010
+  volume: "132"
+  pages: "15185–15191"
+  doi: "10.1021/ja106685w"
+  section: prior
+
+- title: "Mechanism of the Cobalt Oxazoline Palladacycle (COP)-Catalyzed Asymmetric Synthesis of Allylic Esters"
+  authors: "Jeffrey S. Cannon, Stefan F. Kirsch, Larry E. Overman, Helen F. Sneddon"
+  journal: "J. Am. Chem. Soc."
+  year: 2010
+  volume: "132"
+  pages: "15192–15203"
+  doi: "10.1021/ja106688j"
+  section: prior

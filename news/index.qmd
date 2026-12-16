@@ -1,0 +1,12 @@
+---
+title: "News"
+listing:
+  contents: "*/index.md"
+  sort: "date desc"
+  type: default
+  categories: false
+  date-format: "MMMM D, YYYY"
+  fields: [image, date, title, description]
+  image-height: 160px
+  page-size: 15
+---

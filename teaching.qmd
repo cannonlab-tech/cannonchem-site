@@ -1,0 +1,19 @@
+---
+title: "Teaching"
+aliases:
+  - /courses/
+---
+
+### Organic Chemistry I and II (Chem 220 and 221)
+
+Introductory organic chemistry is designed to give students the skills to understand the structure and interactions of covalently-bonded molecules containing carbon. Key topics include molecular structure, intermolecular interactions, reactivity, and synthesis. Special emphasis is placed on developing logical problem-solving skills around multi-step synthesis and electron motion in reaction mechanisms.
+
+### Organic Chemistry Labs I and II (Chem 220L and 221L)
+
+Organic chemistry lab teaches the techniques and general reactions of organic chemistry. The first semester focuses on introducing proper techniques for conducting reactions, purifying products, and analyzing the structure and purity of these products. The second semester applies these techniques to the synthesis of several interesting organic molecules.
+
+### Physical Organic Chemistry (Chem 360)
+
+Physical organic chemistry is the detailed study of organic reactions and their mechanisms. In this class, students are given the tools to create mechanistic hypotheses for organic processes and design experiments to support or disprove them. Students will be able to utilize frontier molecular orbital theory to make generalizations about reactivity. Students will also be exposed to density functional theory (DFT) as a method for studying the structure and reactivity of organic reactions.
+
+*Offered in Spring of odd-numbered years.*

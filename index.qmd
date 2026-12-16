@@ -1,0 +1,105 @@
+---
+title: "The Cannon Lab"
+pagetitle: "The Cannon Lab · Occidental College"
+page-layout: full
+body-classes: home
+listing:
+  - id: hero
+    contents: hero.yml
+    template: _templates/hero.ejs
+    sort: false
+  - id: research-cards
+    contents: research/*.md
+    template: _templates/research-cards.ejs
+    sort: "order"
+    fields: [title, description, image, image-alt, order]
+  - id: latest-news
+    contents: news/*/index.md
+    template: _templates/news-rows.ejs
+    sort: "date desc"
+    max-items: 3
+    date-format: "MMM D, YYYY"
+  - id: recent-pubs
+    contents: publications.yml
+    template: _templates/pubs-recent.ejs
+    sort: false
+    max-items: 2
+---
+
+::: {.hero}
+::: {.hero-text}
+[Organic chemistry research at Occidental College]{.hero-eyebrow}
+
+# New ways to build carbon–carbon bonds
+
+::: {.lead}
+Discovering and developing new carbon–carbon bond-forming reactions with undergraduate researchers. Focusing on photoredox catalysis and target-directed synthesis projects augmented by careful computational analysis.
+:::
+
+::: {.btn-row}
+[Explore our research](research/index.qmd){.btn-dark} [Join the lab](join.qmd){.btn-outline-dark}
+:::
+:::
+
+::: {.hero-photo}
+::: {#hero}
+:::
+:::
+:::
+
+::: {.section-head}
+## Research
+[All research areas →](research/index.qmd)
+:::
+
+::: {#research-cards}
+:::
+
+::: {.two-col}
+::: {}
+::: {.section-head}
+## News
+[All news →](news/index.qmd)
+:::
+
+::: {#latest-news}
+:::
+:::
+
+::: {}
+::: {.section-head}
+## Recent papers
+[All publications →](publications.qmd)
+:::
+
+::: {#recent-pubs}
+:::
+:::
+:::
+
+::: {.section-head}
+## The group
+[Meet everyone →](people/index.qmd)
+:::
+
+::: {.two-col}
+::: {}
+![](assets/people/group-2025.jpg){fig-alt="The Cannon Lab group, Summer 2025" style="width:100%; max-height: 420px; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 40%; border-radius: 12px;"}
+:::
+
+::: {}
+Twelve undergraduates and a research associate, majoring in chemistry, biochemistry, biology and beyond. Our alumni have gone on to PhD programs, medical school, industry and NSF Graduate Research Fellowships.
+
+[Jeff Cannon](people/jeff.qmd), Associate Professor of Chemistry, leads the lab.
+
+[Current members and alumni →](people/index.qmd)
+:::
+:::
+
+::: {.join-band}
+::: {}
+## Oxy student? Do research with us.
+We take new students for the academic year and the summer research program. No experience needed beyond organic chemistry.
+:::
+[Email Prof. Cannon](mailto:jcannon@oxy.edu){.btn-light-cta}
+:::

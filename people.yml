@@ -1,0 +1,406 @@
+# People in the Cannon Lab.
+#
+# ADD A STUDENT: copy one block (from "- name:" down to the blank line),
+#   paste it in the CURRENT section, and edit it. Optional fields: major, photo.
+#   Photos go in assets/people/ (square, about 600x600 px), e.g.
+#     photo: /assets/people/kenneth-huang.jpg
+#
+# GRADUATION: change  status: current  to  status: alumni  and, if you know
+#   it, add a line like   next: PhD in Chemistry, UC Berkeley
+#   The person moves from the People page to the Alumni list automatically.
+#
+# role is one of: pi, postdoc, staff, graduate, undergraduate
+
+# ---------- CURRENT MEMBERS ----------
+
+- name: Jeff Cannon
+  role: pi
+  status: current
+  title: Associate Professor of Chemistry
+  photo: /assets/people/jeff-cannon.jpg
+  email: jcannon@oxy.edu
+  page: /people/jeff.html
+
+- name: Rachel Schachter
+  role: staff
+  status: current
+  title: Research Associate
+  degree: A.B. Occidental College
+
+- name: Allison Bello
+  role: undergraduate
+  status: current
+  year: 2026
+  major: Biochemistry
+
+- name: Oakley Cook
+  role: undergraduate
+  status: current
+  year: 2027
+  major: Biochemistry
+
+- name: Madeline Fernandez
+  role: undergraduate
+  status: current
+  year: 2028
+
+- name: Ben Rachel Gross
+  role: undergraduate
+  status: current
+  year: 2027
+  major: Chemistry
+
+- name: Ixchel Hernandez
+  role: undergraduate
+  status: current
+  year: 2027
+  major: Urban & Environmental Policy
+
+- name: Kenneth Huang
+  role: undergraduate
+  status: current
+  year: 2026
+  major: Chemistry
+
+- name: Nathan Kim
+  role: undergraduate
+  status: current
+  year: 2026
+  major: Biology
+
+- name: Sua Kim
+  role: undergraduate
+  status: current
+  year: 2028
+
+- name: Kyle Share
+  role: undergraduate
+  status: current
+  year: 2027
+  major: Biochemistry and Kinesiology
+
+- name: Ian Terell
+  role: undergraduate
+  status: current
+  year: 2026
+  major: Chemistry and CSLC
+
+- name: Ozan Topalan
+  role: undergraduate
+  status: current
+  year: 2027
+  major: Biochemistry
+
+- name: Jack Yurich
+  role: undergraduate
+  status: current
+  year: 2028
+
+# ---------- ALUMNI (newest first) ----------
+
+- name: Morgan Jackson
+  role: undergraduate
+  status: alumni
+  year: 2025
+  major: Psychology
+
+- name: Haeyoon Kim
+  role: undergraduate
+  status: alumni
+  year: 2025
+  major: Biochemistry
+
+- name: Songhee Lee
+  role: undergraduate
+  status: alumni
+  year: 2025
+  major: Biochemistry
+
+- name: Carter Park
+  role: undergraduate
+  status: alumni
+  year: 2025
+  major: Biochemistry
+
+- name: Zane Blum
+  role: undergraduate
+  status: alumni
+  year: 2024
+  major: Chemistry
+
+- name: Chris Boeke
+  role: undergraduate
+  status: alumni
+  year: 2024
+  major: Chemistry and CSLC
+  next: Graduate Student in Chemistry, USC
+
+- name: Ciara Gillen
+  role: undergraduate
+  status: alumni
+  year: 2024
+  major: Chemistry
+  next: Graduate Student in Chemistry, Vanderbilt
+
+- name: Kiana Kea
+  role: undergraduate
+  status: alumni
+  year: 2024
+  next: Scientist, Ambercycle
+
+- name: Allison Shao
+  role: undergraduate
+  status: alumni
+  year: 2024
+  next: Graduate Student in Chemistry, USC
+
+- name: Lucien Delgutte
+  role: undergraduate
+  status: alumni
+  year: 2023
+  major: Chemistry
+  next: Graduate Student in Chemistry, Vanderbilt
+
+- name: Chris George
+  role: undergraduate
+  status: alumni
+  year: 2023
+  major: Biochemistry
+  next: Graduate Student in Biochemistry, UCLA
+
+- name: Gahan Lahiri
+  role: undergraduate
+  status: alumni
+  year: 2023
+  major: Biology
+
+- name: Kayla Lin
+  role: undergraduate
+  status: alumni
+  year: 2023
+  major: Biology
+  next: Master’s in Public Health, Johns Hopkins
+
+- name: Rachel Zhang
+  role: undergraduate
+  status: alumni
+  year: 2023
+  major: Chemistry
+  next: 2024 NSF GRFP Awardee · Graduate Student in Chemistry, UC Santa Barbara
+
+- name: Greg Evans
+  role: undergraduate
+  status: alumni
+  year: 2022
+  major: Biochemistry
+  next: Scientist at Rampart Bioscience
+
+- name: Clarissa Kiyomura
+  role: undergraduate
+  status: alumni
+  year: 2022
+  next: Boston Optometry School
+
+- name: Claire Luethe
+  role: undergraduate
+  status: alumni
+  year: 2022
+
+- name: Kian Shamskhou
+  role: undergraduate
+  status: alumni
+  year: 2022
+  next: Fulbright Research Fellowship, Austria
+
+- name: Max Young
+  role: undergraduate
+  status: alumni
+  year: 2022
+
+- name: Aerin Mellott
+  role: undergraduate
+  status: alumni
+  year: 2021
+  next: Medical School, Western University College of Osteopathic Medicine
+
+- name: Alex Orebic
+  role: undergraduate
+  status: alumni
+  year: 2021
+  major: Chemistry
+  next: Master of Business and Science, Keck Graduate Institute
+
+- name: Sophia Yang
+  role: undergraduate
+  status: alumni
+  year: 2021
+  major: Biochemistry
+  next: Software Engineer, Amazon
+
+- name: Kiersten Gabaldon
+  role: undergraduate
+  status: alumni
+  year: 2020
+  major: Economics
+  next: Medical School
+
+- name: Marc Kawada
+  role: undergraduate
+  status: alumni
+  year: 2020
+  major: Chemistry
+  next: Graduate School in Chemistry, University of California Irvine
+
+- name: Yuri Lee
+  role: undergraduate
+  status: alumni
+  year: 2020
+  major: Chemistry
+  next: Research Scientist, Janssen Pharmaceuticals
+
+- name: Kayla Steinke
+  role: undergraduate
+  status: alumni
+  year: 2020
+  major: Chemistry
+  next: Bridges Academy
+
+- name: Joseph Costello
+  role: undergraduate
+  status: alumni
+  year: 2019
+  major: Chemistry
+  next: Masters of Environmental Engineering, CU Boulder
+
+- name: Anne Marie Crooke
+  role: undergraduate
+  status: alumni
+  year: 2019
+  major: Biochemistry
+  next: Graduate School in Chemistry, Harvard University
+
+- name: Daniel Essayan
+  role: undergraduate
+  status: alumni
+  year: 2019
+  major: Chemistry
+  next: Graduate School in Chemistry, University of California, Irvine
+
+- name: Tre’Shunda James
+  role: undergraduate
+  status: alumni
+  year: 2019
+  major: Physics
+  next: Graduate School in Physics
+
+- name: Paul Tomlinson
+  role: undergraduate
+  status: alumni
+  year: 2019
+  major: Chemistry
+  next: MBA, Rice University
+
+- name: Santiago Bedoya-Gallego
+  role: undergraduate
+  status: alumni
+  year: 2018
+  major: Biochemistry
+  next: Dental school
+
+- name: Molly Brown
+  role: undergraduate
+  status: alumni
+  year: 2018
+  major: Chemistry
+  next: Nursing School, Boston College
+
+- name: Katherine Forbes
+  role: undergraduate
+  status: alumni
+  year: 2018
+  major: Chemistry
+  next: Ph.D. in Chemistry, Harvard University
+
+- name: Scott Niman
+  role: undergraduate
+  status: alumni
+  year: 2018
+  major: Chemistry
+  next: Ph.D. in Chemistry, University of California Irvine
+
+- name: Matthew Schmidt
+  role: undergraduate
+  status: alumni
+  year: 2018
+  major: Biochemistry
+  next: Japan Exchange and Teaching (JET) Program · Medical School, Chicago Medical School
+
+- name: Tina Zolfaghari
+  role: undergraduate
+  status: alumni
+  year: 2018
+  major: Biochemistry
+  next: PharmD at University of California, San Francisco
+
+- name: Natalie Dwulet
+  role: undergraduate
+  status: alumni
+  year: 2017
+  major: Chemistry
+  next: Ph.D. in chemistry, University of California, Irvine
+
+- name: Nicholas Foy
+  role: undergraduate
+  status: alumni
+  year: 2017
+  major: Chemistry
+  next: Ph.D. in chemistry, University of California, Irvine
+
+- name: Benjamin Sartor
+  role: undergraduate
+  status: alumni
+  year: 2017
+  major: Chemistry
+  next: M.S. in chemical engineering, Columbia University · Ph.D. in chemical engineering, NYU
+
+- name: Trent Benedick
+  role: undergraduate
+  status: alumni
+  year: 2017
+  major: Biochemistry
+  next: Graduate school in biomedical engineering, University of Southern California
+
+- name: Max Gruber
+  role: undergraduate
+  status: alumni
+  year: 2017
+  major: Chemistry
+  next: Medical School, Georgetown University
+
+- name: Brad Kawano
+  role: undergraduate
+  status: alumni
+  year: 2017
+  major: Philosophy
+  next: Medical School, Duke University
+
+- name: Isaac Wang
+  role: undergraduate
+  status: alumni
+  year: 2017
+  major: Biochemistry
+  next: Medical School, University of Utah
+
+- name: Jacob Sertich
+  role: undergraduate
+  status: alumni
+  year: 2016
+  major: Chemistry
+  next: UCLA School of Architecture
+
+- name: Alex Rand
+  role: undergraduate
+  status: alumni
+  year: 2015
+  major: Chemistry
+  next: Graduate school in Chemistry, University of Michigan · Postdoctoral Scholar, California Institute of Technology
