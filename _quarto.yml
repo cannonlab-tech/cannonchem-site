@@ -35,11 +35,10 @@ website:
         href: join.qmd
   page-footer:
     left: |
-      **The Cannon Lab** · Department of Chemistry & Biochemistry  
+      **The Cannon Lab** · Department of Chemistry  
       Occidental College, 1600 Campus Rd. M-5, Los Angeles, CA 90041
     right: |
-      [jcannon@oxy.edu](mailto:jcannon@oxy.edu)  
-      Supported by NIH NIGMS, NSF, Organic Syntheses and the Dreyfus Foundation
+      [jcannon@oxy.edu](mailto:jcannon@oxy.edu)
 
 format:
   html:
