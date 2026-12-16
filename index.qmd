@@ -35,10 +35,6 @@ listing:
 ::: {.lead}
 Discovering and developing new carbon–carbon bond-forming reactions with undergraduate researchers. Focusing on photoredox catalysis and target-directed synthesis projects augmented by careful computational analysis.
 :::
-
-::: {.btn-row}
-[Explore our research](research/index.qmd){.btn-dark}
-:::
 :::
 
 ::: {.hero-photo}
