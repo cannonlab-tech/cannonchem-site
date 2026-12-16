@@ -12,6 +12,15 @@
 #   image:     optional graphical abstract in assets/pubs/
 #   pages:     page range, article number, or "ASAP"
 
+- title: "Enantioselective Synthesis of a Functionalized Indolizidine Core by a Dianionic Ireland–Claisen Rearrangement"
+  authors: "Ciara E. Gillen, Daniel E. Essayan, Rachel M. Schachter, Clarissa A. Kiyomura, Jeffrey S. Cannon*"
+  students: ["Ciara E. Gillen", "Daniel E. Essayan", "Rachel M. Schachter", "Clarissa A. Kiyomura"]
+  journal: "J. Org. Chem."
+  year: 2026
+  pages: "ASAP"
+  doi: "10.1021/acs.joc.6c02206"
+  section: oxy
+
 - title: "A Mild and Chemoselective Photoredox-Catalyzed Reduction of Aromatic Ketones"
   authors: "Chris Boeke, Aerin Mellott, Gahan Lahiri, Hin Yu Kenneth Huang, Jeffrey S. Cannon*"
   students: ["Chris Boeke", "Aerin Mellott", "Gahan Lahiri", "Hin Yu Kenneth Huang"]
@@ -29,7 +38,7 @@
   journal: "J. Org. Chem."
   year: 2022
   volume: "87"
-  pages: "3498"
+  pages: "3498–3510"
   doi: "10.1021/acs.joc.1c03055"
   image: /assets/pubs/2022-joc.png
   section: oxy

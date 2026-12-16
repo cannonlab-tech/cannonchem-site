@@ -21,16 +21,22 @@
   email: jcannon@oxy.edu
   page: /people/jeff.html
 
-- name: Rachel Schachter
-  role: staff
-  status: current
-  title: Research Associate
-  degree: A.B. Occidental College
-
-- name: Allison Bello
+- name: Kyle Share
   role: undergraduate
   status: current
-  year: 2026
+  year: 2027
+  major: Biochemistry and Kinesiology
+
+- name: Ben Rachel Gross
+  role: undergraduate
+  status: current
+  year: 2027
+  major: Chemistry
+
+- name: Ozan Topalan
+  role: undergraduate
+  status: current
+  year: 2027
   major: Biochemistry
 
 - name: Oakley Cook
@@ -39,64 +45,116 @@
   year: 2027
   major: Biochemistry
 
-- name: Madeline Fernandez
-  role: undergraduate
-  status: current
-  year: 2028
-
-- name: Ben Rachel Gross
-  role: undergraduate
-  status: current
-  year: 2027
-  major: Chemistry
-
 - name: Ixchel Hernandez
   role: undergraduate
   status: current
   year: 2027
   major: Urban & Environmental Policy
 
-- name: Kenneth Huang
+- name: Julie Wang
   role: undergraduate
   status: current
-  year: 2026
-  major: Chemistry
+  year: 2027
+  major: Psychology
 
-- name: Nathan Kim
+- name: Madeline Fernandez
   role: undergraduate
   status: current
-  year: 2026
-  major: Biology
+  year: 2028
+  major: Cognitive Science
 
 - name: Sua Kim
   role: undergraduate
   status: current
   year: 2028
 
-- name: Kyle Share
-  role: undergraduate
-  status: current
-  year: 2027
-  major: Biochemistry and Kinesiology
-
-- name: Ian Terell
-  role: undergraduate
-  status: current
-  year: 2026
-  major: Chemistry and CSLC
-
-- name: Ozan Topalan
-  role: undergraduate
-  status: current
-  year: 2027
-  major: Biochemistry
-
 - name: Jack Yurich
   role: undergraduate
   status: current
   year: 2028
+  major: Chemistry
+
+- name: Amelia Vena
+  role: undergraduate
+  status: current
+  year: 2028
+  major: Chemistry
+
+- name: Chris Sung
+  role: undergraduate
+  status: current
+  year: 2028
+
+- name: Vivien McAmis
+  role: undergraduate
+  status: current
+  year: 2028
+
+- name: Siena Kraft
+  role: undergraduate
+  status: current
+  year: 2029
+
+- name: Isaac Wright
+  role: undergraduate
+  status: current
+  year: 2029
+
+- name: Tyler Leung
+  role: undergraduate
+  status: current
+  year: 2029
 
 # ---------- ALUMNI (newest first) ----------
+
+- name: Izzy Man
+  role: undergraduate
+  status: alumni
+  year: 2027
+  major: Cognitive Science
+
+- name: Echo Ramirez
+  role: undergraduate
+  status: alumni
+  year: 2027
+
+- name: Ximena Segoviano
+  role: undergraduate
+  status: alumni
+  year: 2027
+  major: Biochemistry
+
+- name: Allison Bello
+  role: undergraduate
+  status: alumni
+  year: 2026
+  major: Biochemistry
+
+- name: Kenneth Huang
+  role: undergraduate
+  status: alumni
+  year: 2026
+  major: Chemistry
+  next: Mass spectrometry technician, Mayo Clinic
+
+- name: Nathan Kim
+  role: undergraduate
+  status: alumni
+  year: 2026
+  major: Biology
+
+- name: Ian Terell
+  role: undergraduate
+  status: alumni
+  year: 2026
+  major: Chemistry and CSLC
+  next: Teaching
+
+- name: Chelsea Groves
+  role: undergraduate
+  status: alumni
+  year: 2025
+  major: Chemistry
 
 - name: Morgan Jackson
   role: undergraduate
@@ -122,6 +180,20 @@
   year: 2025
   major: Biochemistry
 
+- name: Rachel Schachter
+  role: staff
+  status: alumni
+  year: 2025
+  major: Chemistry
+  next: Research Associate, Cannon Lab · PhD program, UC Santa Barbara
+
+- name: Alison Wong
+  role: undergraduate
+  status: alumni
+  year: 2025
+  major: Biochemistry
+  next: Keck Graduate Institute
+
 - name: Zane Blum
   role: undergraduate
   status: alumni
@@ -146,19 +218,21 @@
   role: undergraduate
   status: alumni
   year: 2024
+  major: Biology
   next: Scientist, Ambercycle
 
 - name: Allison Shao
   role: undergraduate
   status: alumni
   year: 2024
+  major: Biochemistry
   next: Graduate Student in Chemistry, USC
 
 - name: Lucien Delgutte
   role: undergraduate
   status: alumni
   year: 2023
-  major: Chemistry
+  major: Chemistry and CSLC
   next: Graduate Student in Chemistry, Vanderbilt
 
 - name: Chris George
@@ -167,6 +241,32 @@
   year: 2023
   major: Biochemistry
   next: Graduate Student in Biochemistry, UCLA
+
+- name: Amanda Hsieh
+  role: undergraduate
+  status: alumni
+  year: 2023
+  major: Biology
+
+- name: Daniel Kim
+  role: undergraduate
+  status: alumni
+  year: 2023
+  major: Biochemistry
+  next: Music industry
+
+- name: Josephine Kim
+  role: undergraduate
+  status: alumni
+  year: 2023
+  major: Psychology
+
+- name: Matthew Klein
+  role: undergraduate
+  status: alumni
+  year: 2023
+  major: CSLC
+  next: Research assistant, Colorado
 
 - name: Gahan Lahiri
   role: undergraduate
@@ -199,35 +299,41 @@
   role: undergraduate
   status: alumni
   year: 2022
+  major: Biochemistry
   next: Boston Optometry School
 
 - name: Claire Luethe
   role: undergraduate
   status: alumni
   year: 2022
+  major: Chemistry
 
 - name: Kian Shamskhou
   role: undergraduate
   status: alumni
   year: 2022
+  major: Biochemistry
   next: Fulbright Research Fellowship, Austria
 
 - name: Max Young
   role: undergraduate
   status: alumni
   year: 2022
+  major: Chemistry
+  next: Terray Therapeutics
 
 - name: Aerin Mellott
   role: undergraduate
   status: alumni
   year: 2021
+  major: Kinesiology
   next: Medical School, Western University College of Osteopathic Medicine
 
 - name: Alex Orebic
   role: undergraduate
   status: alumni
   year: 2021
-  major: Chemistry
+  major: Chemistry and Economics
   next: Master of Business and Science, Keck Graduate Institute
 
 - name: Sophia Yang
@@ -236,6 +342,18 @@
   year: 2021
   major: Biochemistry
   next: Software Engineer, Amazon
+
+- name: David Barnett
+  role: undergraduate
+  status: alumni
+  year: 2020
+  major: Chemistry
+
+- name: David Collins
+  role: undergraduate
+  status: alumni
+  year: 2020
+  major: Chemistry
 
 - name: Kiersten Gabaldon
   role: undergraduate
@@ -249,14 +367,21 @@
   status: alumni
   year: 2020
   major: Chemistry
-  next: Graduate School in Chemistry, University of California Irvine
+  next: Graduate School in Chemistry, University of California Irvine · NDSEG Fellowship
 
 - name: Yuri Lee
   role: undergraduate
   status: alumni
   year: 2020
-  major: Chemistry
+  major: Chemistry and Economics
   next: Research Scientist, Janssen Pharmaceuticals
+
+- name: Hailey Lister
+  role: undergraduate
+  status: alumni
+  year: 2020
+  major: Biochemistry
+  next: Boundless Brilliance, then Medical School
 
 - name: Kayla Steinke
   role: undergraduate
@@ -264,6 +389,13 @@
   year: 2020
   major: Chemistry
   next: Bridges Academy
+
+- name: Warren Zhang
+  role: undergraduate
+  status: alumni
+  year: 2020
+  major: Biochemistry
+  next: Medical School
 
 - name: Joseph Costello
   role: undergraduate
@@ -277,7 +409,7 @@
   status: alumni
   year: 2019
   major: Biochemistry
-  next: Graduate School in Chemistry, Harvard University
+  next: Graduate School in Chemistry, Harvard University · NSF GRFP 2021
 
 - name: Daniel Essayan
   role: undergraduate
@@ -319,7 +451,7 @@
   status: alumni
   year: 2018
   major: Chemistry
-  next: Ph.D. in Chemistry, Harvard University
+  next: Ph.D. in Chemistry, Harvard University · Goldwater Honorable Mention 2017 · ACS Division of Organic Chemistry SURF
 
 - name: Scott Niman
   role: undergraduate
@@ -342,33 +474,26 @@
   major: Biochemistry
   next: PharmD at University of California, San Francisco
 
-- name: Natalie Dwulet
-  role: undergraduate
-  status: alumni
-  year: 2017
-  major: Chemistry
-  next: Ph.D. in chemistry, University of California, Irvine
-
-- name: Nicholas Foy
-  role: undergraduate
-  status: alumni
-  year: 2017
-  major: Chemistry
-  next: Ph.D. in chemistry, University of California, Irvine
-
-- name: Benjamin Sartor
-  role: undergraduate
-  status: alumni
-  year: 2017
-  major: Chemistry
-  next: M.S. in chemical engineering, Columbia University · Ph.D. in chemical engineering, NYU
-
 - name: Trent Benedick
   role: undergraduate
   status: alumni
   year: 2017
   major: Biochemistry
   next: Graduate school in biomedical engineering, University of Southern California
+
+- name: Natalie Dwulet
+  role: undergraduate
+  status: alumni
+  year: 2017
+  major: Chemistry
+  next: Ph.D. in chemistry, University of California, Irvine · Goldwater Scholar 2016 · NSF GRFP 2017
+
+- name: Nicholas Foy
+  role: undergraduate
+  status: alumni
+  year: 2017
+  major: Chemistry
+  next: Ph.D. in chemistry, University of California, Irvine · NSF GRFP Honorable Mention
 
 - name: Max Gruber
   role: undergraduate
@@ -384,12 +509,31 @@
   major: Philosophy
   next: Medical School, Duke University
 
+- name: Benjamin Sartor
+  role: undergraduate
+  status: alumni
+  year: 2017
+  major: Chemistry
+  next: M.S. in chemical engineering, Columbia University · Ph.D. in chemical engineering, NYU
+
+- name: Adam Theisen
+  role: undergraduate
+  status: alumni
+  year: 2017
+  major: Biochemistry
+
 - name: Isaac Wang
   role: undergraduate
   status: alumni
   year: 2017
   major: Biochemistry
   next: Medical School, University of Utah
+
+- name: Rizwan Sardar
+  role: undergraduate
+  status: alumni
+  year: 2016
+  major: Chemistry
 
 - name: Jacob Sertich
   role: undergraduate
@@ -403,4 +547,4 @@
   status: alumni
   year: 2015
   major: Chemistry
-  next: Graduate school in Chemistry, University of Michigan · Postdoctoral Scholar, California Institute of Technology
+  next: Graduate school in Chemistry, University of Michigan · Postdoctoral Scholar, California Institute of Technology · NSF GRFP Honorable Mention

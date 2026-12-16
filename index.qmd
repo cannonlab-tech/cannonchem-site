@@ -88,9 +88,9 @@ Discovering and developing new carbon–carbon bond-forming reactions with under
 :::
 
 ::: {}
-Twelve undergraduates and a research associate, majoring in chemistry, biochemistry, biology and beyond. Our alumni have gone on to PhD programs, medical school, industry and NSF Graduate Research Fellowships.
+Fifteen undergraduate researchers, majoring in chemistry, biochemistry, psychology and beyond. Our alumni have gone on to PhD programs, medical school, industry and NSF Graduate Research Fellowships.
 
-[Jeff Cannon](people/jeff.qmd), Associate Professor of Chemistry, leads the lab.
+[Jeff Cannon](people/jeff.qmd), Associate Professor and Chair of Chemistry, leads the lab.
 
 [Current members and alumni →](people/index.qmd)
 :::

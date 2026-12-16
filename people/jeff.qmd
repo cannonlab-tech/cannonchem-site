@@ -1,6 +1,6 @@
 ---
 title: "Jeff Cannon"
-subtitle: "Associate Professor of Chemistry · Biochemistry Advisory Committee · Occidental College"
+subtitle: "Associate Professor and Chair of Chemistry · Occidental College"
 aliases:
   - /jeff/
 ---
@@ -14,40 +14,85 @@ aliases:
 :::
 :::
 
+## Academic positions
+
+| Position | Institution | Years |
+| --- | --- | --- |
+| Chair, Department of Chemistry | Occidental College | 2026–present |
+| Associate Professor of Chemistry | Occidental College | 2020–present |
+| Assistant Professor of Chemistry | Occidental College | 2014–2020 |
+| Adjunct Professor of Chemistry | Occidental College | 2013–2014 |
+| NIH Ruth L. Kirschstein Postdoctoral Scholar (advisor: Robert H. Grubbs) | California Institute of Technology | 2012–2014 |
+
 ## Education
 
-*California Institute of Technology*  
-NIH Postdoctoral Scholar 2012–2014  
-Advisor: Robert H. Grubbs
-
 *University of California, Irvine*  
-Ph.D. in Chemistry (2007–2012)  
-Advisor: Larry E. Overman
+Ph.D. in Chemistry, 2012  
+Advisor: Larry E. Overman  
+Dissertation: *Investigation of the Scope and Mechanism of the Palladium-Catalyzed Synthesis of Enantioenriched Allylic Esters from Prochiral (Z)-Allylic Alcohols and Progress Toward the Total Synthesis of (–)-Massadine*
 
 *Occidental College*  
-B.A. in Chemistry (2003–2007)  
+B.A. in Chemistry with Honors, *magna cum laude*, 2007  
+Minors in Music and Japanese Studies  
 Advisor: Donald R. Deardorff
 
 ## Biosketch
 
 Jeff graduated from Occidental College *magna cum laude* with honors where he worked with Prof. Donald Deardorff. He then moved to UC Irvine where he worked with Prof. Larry Overman on catalysis and total synthesis projects to earn his Ph.D. in 2012. After two years as an NIH postdoctoral fellow in the laboratory of Nobel laureate Prof. Robert Grubbs, Jeff returned to his alma mater as a professor specializing in organic chemistry. Jeff teaches introductory organic chemistry as well as advanced classes in organic synthesis and physical organic chemistry. His research interests are centered around new methods for the stereoselective formation of carbon-carbon bonds. Outside of lab, Jeff enjoys long-distance cycling.
 
-## Honors and Grants
+## Honors and grants
 
-- National Institutes of Health R15 Grant, 2024
-- Organic Syntheses Research Grant for Faculty at a PUI, 2024
+- Jean Dreyfus Lectureship for Undergraduate Institutions, 2024
+- National Institutes of Health R15 Research Grant, 2024
+- Organic Syntheses, Inc. Grant for Summer Research at an Undergraduate Institution, 2024
 - Henry Dreyfus Teacher-Scholar Award, 2022
-- National Institutes of Health R15 Grant, 2020
-- National Science Foundation Major Research Instrumentation Grant for a 400 MHz NMR Spectrometer (PI), 2020
-- Organic Syntheses Research Grant for Faculty at a PUI, 2020
-- National Science Foundation Major Research Instrumentation Grant for a high-performance computing cluster (co-PI), 2019
-- National Science Foundation Research at Undergraduate Institutions Grant, 2019
-- Occidental College Faculty Enrichment Grant, 2018
+- NSF RUI Supplement to support high school student researchers (MPS-High), 2022
+- National Institutes of Health R15 Research Grant, 2020
+- NSF Major Research Instrumentation Grant for a 400 MHz NMR Spectrometer (PI), 2020
+- Organic Syntheses, Inc. Grant for Summer Research at an Undergraduate Institution, 2020
+- NSF Major Research Instrumentation Grant for a High-Performance Computer Cluster (co-PI), 2019
+- NSF Research at Undergraduate Institutions Grant, 2019
 - ACS Petroleum Research Fund Undergraduate New Investigator Grant, 2016
-- NIH Ruth L. Kirschstein NRSA Postdoctoral Fellowship, 2012–2014
+- NIH Ruth L. Kirschstein NRSA Postdoctoral Fellowship (NIGMS), 2012
 - Bristol-Myers Squibb Minority Chemist Fellowship, 2010
-- NSF Graduate Research Fellowship; Honorable Mention, 2008
-- UC Irvine Dissertation Fellowship, 2012
-- UC Irvine Chancellor’s Fellowship, 2007
+- NSF Graduate Research Fellowship, Honorable Mention, 2008
+- Phi Beta Kappa, 2007
 - Barry M. Goldwater Scholar, 2006
-- Pfizer Summer Research Fellow, 2006
+- Pfizer Summer Undergraduate Research Fellowship, 2006
+
+## Invited talks and presentations
+
+- “An Enantioselective Synthesis of Indolizidine Alkaloids,” ACS Western Regional Meeting, Memorial Symposium in Honor of Robert H. Grubbs (invited), San Jose, CA, October 2025
+- “Making C–C Bonds at a Liberal Arts College,” Fall 2024 ACS National Meeting, Organic Syntheses invited lecture, Denver, CO, August 2024
+- “An Enantioselective Synthesis of Indolizidine Alkaloids,” Florida Heterocycles and Synthesis Conference, University of Florida, March 2024
+- “Making C–C Bonds at a Liberal Arts College,” Hamilton College, October 2023
+- “Making C–C Bonds at a Liberal Arts College,” University of California, Santa Barbara, April 2023
+- “Making C–C Bonds at a Liberal Arts College,” University of California, Irvine, November 2022
+- “Combined enzyme- and transition metal-catalyzed strategy for the syntheses of nitrogen heterocycles: (–)-coniine, DAB-1, and nectrisine,” Spring 2022 ACS National Meeting, San Diego, CA, March 2022
+- “Photoredox-Catalyzed Anion Oxidation in Carbon–Carbon Bond Formation,” Florida Heterocycles and Synthesis Conference, University of Florida, March 2022
+- “Chiral auxiliaries as useful tools for the stereoselective synthesis of non-canonical amino acids,” Pomona College, November 2021
+- “New Methods for Carbon-Carbon Bond Formation,” California State University Long Beach, April 2019
+- “Making Carbon-Carbon Bonds at a Liberal Arts College,” The Scripps Research Institute, October 2018
+- “New Methods for Carbon-Carbon Bond Formation,” California State University Channel Islands, September 2018
+- “Dual Lewis acid/photoredox-catalyzed addition of ketyl radicals to vinylogous carbonates in the synthesis of 2,6-dioxabicyclo[3.3.0]octan-3-ones,” 256th ACS National Meeting, Boston, MA, August 2018
+
+Cannon Lab students have presented their work at the National Organic Chemistry Symposium, ACS National Meetings, the ACS Division of Organic Chemistry SURF Conference, and in 33 presentations at the Southern California Conference on Undergraduate Research.
+
+## Professional service
+
+- Chair, Occidental College Department of Chemistry, 2026–present
+- Elected Member, Occidental College Faculty Council, 2023–2026
+- Council on Undergraduate Research: Elected Chemistry Division Representative, 2022–2025; Advocacy Committee, 2024–2025
+- Co-Organizer, Symposium in Honor of Robert H. Grubbs, ACS Western Regional Meeting, 2025
+- Organizer, Occidental College Gray–Hill Seminar Series, 2015–present
+- Faculty advisor, Alpha Chi Sigma Beta Mu chapter, 2015–present
+- Phi Beta Kappa Delta of California chapter: Vice President, 2019 and 2020; Secretary, 2023 and 2026
+- Barry M. Goldwater Scholarship Campus Representative, 2016–2023
+- Member, Occidental College Biochemistry Program Advisory Committee
+- Reviewer: *J. Org. Chem.*, *Org. Lett.*, *ACS Omega*; ACS Petroleum Research Fund (2017–2024); NIH (2020, 2026); NSF (2021, 2023)
+- ACS National Meeting Session Chair, Fall 2018
+- Attendee, Project Kaleidoscope STEM Leadership Institute, 2021
+
+## Memberships
+
+American Chemical Society (Organic Division) · Council on Undergraduate Research · Alpha Chi Sigma · Phi Beta Kappa

@@ -2,7 +2,7 @@
 const order = ['pi','postdoc','staff','graduate','undergraduate'];
 const initials = (n) => n.split(' ').filter(Boolean).map(w => w[0]).slice(0,2).join('');
 const yy = (y) => y ? ` ’${String(y).slice(-2)}` : '';
-const people = items.filter(p => p.role !== 'pi').sort((a,b) => order.indexOf(a.role) - order.indexOf(b.role) || (a.name > b.name ? 1 : -1));
+const people = items.filter(p => p.role !== 'pi').sort((a,b) => order.indexOf(a.role) - order.indexOf(b.role) || (a.name.split(' ').pop().localeCompare(b.name.split(' ').pop())));
 %>
 <div class="person-grid list">
 <% for (const p of people) { %>

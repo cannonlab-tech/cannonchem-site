@@ -17,7 +17,7 @@ listing:
 
 ::: {}
 ### [Jeff Cannon](jeff.qmd)
-Associate Professor of Chemistry  
+Associate Professor and Chair of Chemistry  
 Biochemistry Advisory Committee, Occidental College  
 [jcannon@oxy.edu](mailto:jcannon@oxy.edu)
 :::
@@ -30,6 +30,23 @@ Biochemistry Advisory Committee, Occidental College
 ::: {#members}
 :::
 
+## Student awards
+
+| Student | Award |
+| --- | --- |
+| Rachel Zhang | NSF Graduate Research Fellowship, 2024 |
+| Ian Terell | Fletcher-Jones Science Scholar, 2025 |
+| Ciara Gillen | ACS Organic Division Travel Grant, 2023; Fletcher-Jones Science Scholar, 2023 |
+| Masamu (Marc) Kawada | NDSEG Fellowship, 2022; Fletcher-Jones Science Scholar, 2019 |
+| Kian Shamskhou | Fulbright Research Scholar, 2022; Fletcher-Jones Science Scholar, 2021 |
+| Anne Marie Crooke | NSF Graduate Research Fellowship, 2021; WCC Travel Award, 2019; Norris Science Scholar, 2018 |
+| Yuri Lee | ACS Organic Division Travel Grant, 2019; Best Undergraduate Poster, National Organic Chemistry Symposium, 2019 |
+| Katherine Forbes | ACS Organic Division SURF, 2017; Goldwater Honorable Mention, 2017 |
+| Natalie Dwulet | NSF Graduate Research Fellowship, 2017; Barry M. Goldwater Scholarship, 2016; Norris Science Scholar, 2016 |
+| Nicholas Foy | NSF Graduate Research Fellowship Honorable Mention, 2017 |
+| Alexander Rand | NSF Graduate Research Fellowship Honorable Mention, 2017 |
+| Molly Brown | Fletcher-Jones Science Scholar, 2017 |
+
 ## Alumni
 
-Forty-six Cannon Lab alumni since 2015, and where they went next: [see the full alumni list →](alumni.qmd)
+Sixty-six Cannon Lab alumni since 2015, and where they went next: [see the full alumni list →](alumni.qmd)
