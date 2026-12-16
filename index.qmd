@@ -37,7 +37,7 @@ Discovering and developing new carbon–carbon bond-forming reactions with under
 :::
 
 ::: {.btn-row}
-[Explore our research](research/index.qmd){.btn-dark} [Join the lab](join.qmd){.btn-outline-dark}
+[Explore our research](research/index.qmd){.btn-dark}
 :::
 :::
 
