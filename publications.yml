@@ -12,6 +12,18 @@
 #   image:     optional graphical abstract in assets/pubs/
 #   pages:     page range, article number, or "ASAP"
 
+# NEW from ORCID: check the author list, add * after corresponding authors,
+# and list Oxy undergraduate coauthors under students.
+- title: Alkene Chemoselectivity in Ruthenium‐Catalyzed Z‐Selective Olefin Metathesis
+  authors: Jeffrey S. Cannon, Robert H. Grubbs
+  students: []
+  journal: Angewandte Chemie
+  year: 2013
+  volume: '125'
+  pages: 9171–9174
+  doi: 10.1002/ange.201302724
+  section: oxy
+
 - title: "A Mild and Chemoselective Photoredox-Catalyzed Reduction of Aromatic Ketones"
   authors: "Chris Boeke, Aerin Mellott, Gahan Lahiri, Hin Yu Kenneth Huang, Jeffrey S. Cannon*"
   students: ["Chris Boeke", "Aerin Mellott", "Gahan Lahiri", "Hin Yu Kenneth Huang"]
