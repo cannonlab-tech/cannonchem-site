@@ -2,7 +2,7 @@
 #
 # orcid: Prof. Cannon's ORCID iD, like 0000-0002-1825-0097.
 #        Until this is filled in, the weekly check does nothing.
-orcid: ""
+orcid: "0000-0002-3407-2235"
 
 # DOIs on the ORCID record that should never be added to the website
 # (for example, conference abstracts or duplicates).
