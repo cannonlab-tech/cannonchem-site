@@ -7,7 +7,7 @@ const people = items.filter(p => p.role !== 'pi').sort((a,b) => order.indexOf(a.
 <div class="person-grid list">
 <% for (const p of people) { %>
 <div class="person<%= p.page ? ' has-page' : '' %>" <%= metadataAttrs(p) %>>
-  <div class="avatar"><% if (p.photo) { %><img src="<%- p.photo %>" alt=""><% } else { %><%= initials(p.name) %><% } %></div>
+  <div class="avatar"><% if (p.photo) { %><img src="<%- p.photo %>" alt=""><% } else { %><img class="logo-placeholder" src="/assets/logo.png" alt=""><% } %></div>
   <div><div class="p-name"><% if (p.page) { %><a class="stretched-link" href="<%- p.page %>"><%= p.name %></a><% } else { %><%= p.name %><% } %><%= p.role === 'undergraduate' ? yy(p.year) : '' %></div>
   <div class="p-meta"><%= p.title || p.major || '' %><% if (p.degree) { %><br><%= p.degree %><% } %></div></div>
 </div>

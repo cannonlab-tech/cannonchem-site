@@ -16,7 +16,7 @@ if (p.linkedin) links.push(`<a href="${p.linkedin}">LinkedIn</a>`);
 if (p.orcid) links.push(`<a href="https://orcid.org/${p.orcid}">ORCID</a>`);
 %>
 <div class="profile" <%= metadataAttrs(p) %>>
-<div class="profile-photo"><% if (p.photo) { %><img src="<%- p.photo %>" alt="<%- p.name %>"><% } else { %><span><%= initials(p.name) %></span><% } %></div>
+<div class="profile-photo"><% if (p.photo) { %><img src="<%- p.photo %>" alt="<%- p.name %>"><% } else { %><img class="logo-placeholder" src="/assets/logo.png" alt="Cannon Lab logo"><% } %></div>
 <div class="profile-details">
 <dl>
 <% for (const [k, v] of rows) { %><dt><%- k %></dt><dd><%- v %></dd><% } %>
