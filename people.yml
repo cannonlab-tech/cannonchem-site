@@ -67,6 +67,7 @@
   role: undergraduate
   status: current
   year: 2028
+  major: Biochemistry
 
 - name: Jack Yurich
   role: undergraduate
@@ -84,11 +85,13 @@
   role: undergraduate
   status: current
   year: 2028
+  major: Chemistry
 
 - name: Vivien McAmis
   role: undergraduate
   status: current
   year: 2028
+  major: Chemistry
 
 - name: Siena Kraft
   role: undergraduate
@@ -106,17 +109,6 @@
   year: 2029
 
 # ---------- ALUMNI (newest first) ----------
-
-- name: Izzy Man
-  role: undergraduate
-  status: alumni
-  year: 2027
-  major: Cognitive Science
-
-- name: Echo Ramirez
-  role: undergraduate
-  status: alumni
-  year: 2027
 
 - name: Ximena Segoviano
   role: undergraduate
@@ -173,6 +165,7 @@
   status: alumni
   year: 2025
   major: Biochemistry
+  next: Quality Systems Specialist at @NuSil Technology
 
 - name: Carter Park
   role: undergraduate
