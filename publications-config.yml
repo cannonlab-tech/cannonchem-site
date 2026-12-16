@@ -6,4 +6,5 @@ orcid: "0000-0002-3407-2235"
 
 # DOIs on the ORCID record that should never be added to the website
 # (for example, conference abstracts or duplicates).
-ignore_dois: []
+ignore_dois:
+  - 10.1002/ange.201302724   # German edition of the 2013 Angewandte paper
