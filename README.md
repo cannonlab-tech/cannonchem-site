@@ -69,6 +69,10 @@ The large homepage photo is picked at random from [`hero.yml`](hero.yml). To add
 | Menu and footer | `_quarto.yml` |
 | Colors and fonts | `styles.scss` |
 
+### Updating the group photo
+
+The homepage and the People page share one photo, `assets/people/group-photo.jpg`. To change it, upload a new landscape photo (about 1800 px wide) with exactly that filename, replacing the old one. Then edit the date in `_variables.yml` (e.g. `"Summer 2027"`), which is used in the caption.
+
 ## Letting students help
 
 The repository is public, so students **don't need to be added as collaborators**. A student with a free GitHub account can propose a change to any file. GitHub copies the repository to their account and opens a pull request for you to review, and nothing goes live until you merge it. That is the safest route: a collaborator could commit straight to `main` by mistake. Every past version of every file is kept in the history, so any mistake can be undone.

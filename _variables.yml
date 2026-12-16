@@ -1,0 +1,4 @@
+# The current group photo is assets/people/group-photo.jpg. It is shown on both
+# the homepage and the People page. To update it, upload a new photo with the
+# same filename (landscape, about 1800 px wide) and change the date below.
+group-photo-date: "Summer 2026"
