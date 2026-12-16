@@ -92,6 +92,7 @@
   volume: "20"
   pages: "3883–3887"
   doi: "10.1021/acs.orglett.8b01464"
+  image: /assets/pubs/8b01464.png
   section: prior
 
 - title: "Palladium(II)-Catalyzed Enantioselective Reactions Using COP Catalysts"
@@ -101,6 +102,7 @@
   volume: "49"
   pages: "2220–2231"
   doi: "10.1021/acs.accounts.6b00398"
+  image: /assets/pubs/6b00398.png
   section: oxy
 
 - title: "Z-Selective Cross-Metathesis and Homodimerization of 3E-1,3-Dienes: Reaction Optimization, Computational Analysis, and Synthetic Applications"
@@ -110,6 +112,7 @@
   volume: "138"
   pages: "14039–14046"
   doi: "10.1021/jacs.6b08387"
+  image: /assets/pubs/6b08387.png
   section: prior
 
 - title: "Carboxylate-Assisted C(sp³)–H Activation in Olefin Metathesis-Relevant Ruthenium Complexes"
@@ -119,6 +122,7 @@
   volume: "136"
   pages: "6733–6743"
   doi: "10.1021/ja5021958"
+  image: /assets/pubs/ja5021958.png
   section: prior
 
 - title: "Alkene Chemoselectivity in Ruthenium-Catalyzed Z-Selective Olefin Metathesis"
@@ -128,6 +132,7 @@
   volume: "52"
   pages: "9001–9004"
   doi: "10.1002/anie.201302724"
+  image: /assets/pubs/201302724.png
   section: prior
 
 - title: "Palladium(II)-Catalyzed Enantioselective Synthesis of 2-Vinyl Oxygen Heterocycles"
@@ -137,6 +142,7 @@
   volume: "77"
   pages: "1961–1973"
   doi: "10.1021/jo202553a"
+  image: /assets/pubs/jo202553a.png
   section: prior
 
 - title: "Palladacyclic Imidazoline-Naphthalene Complexes: Synthesis and Catalytic Performance in Pd(II)-Catalyzed Enantioselective Reactions of Allylic Trichloroacetimidates"
@@ -146,6 +152,7 @@
   volume: "77"
   pages: "1939–1951"
   doi: "10.1021/jo2025724"
+  image: /assets/pubs/jo2025724.png
   section: prior
 
 - title: "Is There No End to the Total Syntheses of Strychnine? Lessons to be Learned for Strategy and Tactics in Total Synthesis"
@@ -155,6 +162,7 @@
   volume: "51"
   pages: "4288–4311"
   doi: "10.1002/anie.201107385"
+  image: /assets/pubs/201107385.png
   section: prior
 
 - title: "Catalytic Asymmetric Synthesis of Chiral Allylic Esters"
@@ -164,6 +172,7 @@
   volume: "132"
   pages: "15185–15191"
   doi: "10.1021/ja106685w"
+  image: /assets/pubs/ja106685w.png
   section: prior
 
 - title: "Mechanism of the Cobalt Oxazoline Palladacycle (COP)-Catalyzed Asymmetric Synthesis of Allylic Esters"
@@ -173,4 +182,5 @@
   volume: "132"
   pages: "15192–15203"
   doi: "10.1021/ja106688j"
+  image: /assets/pubs/ja106688j.png
   section: prior
