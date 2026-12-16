@@ -77,7 +77,13 @@ def entry_from_crossref(msg, doi):
 def to_yaml_block(entry):
     text = yaml.safe_dump([entry], sort_keys=False, allow_unicode=True, width=1000)
     note = "# NEW from ORCID: check the author list, add * after corresponding authors,\n# and list Oxy undergraduate coauthors under students.\n"
-    return note + text
+    abbrev = re.sub(r"[^a-z]", "", (entry.get("journal") or "paper").lower())[:12] or "paper"
+    image = (
+        f"  # GRAPHICAL ABSTRACT: save the TOC graphic from https://doi.org/{entry['doi']}\n"
+        f"  # into assets/pubs/{entry['year']}-{abbrev}.png, then remove the # below:\n"
+        f"  # image: /assets/pubs/{entry['year']}-{abbrev}.png\n"
+    )
+    return note + text + image
 
 
 def main():

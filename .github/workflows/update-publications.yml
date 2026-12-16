@@ -33,5 +33,8 @@ jobs:
             Before merging, please check each new entry:
             - fix the author list if needed and add `*` after corresponding authors
             - list Occidental undergraduate coauthors under `students:` so they are underlined
-            - optionally add a graphical abstract in `assets/pubs/` and an `image:` line
+            - add the graphical abstract: open the paper (DOI link in the entry), save the TOC graphic,
+              upload it in this pull request with **Add file → Upload files** into `assets/pubs/`
+              using the filename shown in the entry's comment, then uncomment its `image:` line.
+              Publisher sites block automated downloads, so this step can't be done by the robot.
           delete-branch: true
