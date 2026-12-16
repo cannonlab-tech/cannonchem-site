@@ -1,6 +1,6 @@
 ---
-title: "Auxiliary-Directed Enolate Alkylation"
-description: "Sulfinamide auxiliaries that steer enolate alkylations to unnatural amino acids with high diastereoselectivity."
+title: "Auxiliary-Directed Reactions of Enolates"
+description: "Sulfinamide auxiliaries that steer enolate reactions to provide amino-acid derivatives with high diastereoselectivity."
 image: /assets/research/auxiliary.jpg
 image-alt: "Scheme: sulfinamide auxiliary-directed alkylation through a fused bicyclic enolate, up to 90% yield and over 20:1 dr"
 order: 2
