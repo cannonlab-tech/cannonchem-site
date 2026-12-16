@@ -99,7 +99,7 @@ Fifteen undergraduate researchers, majoring in chemistry, biochemistry, psycholo
 ::: {.join-band}
 ::: {}
 ## Oxy student? Do research with us.
-We take new students for the academic year and the summer research program. No experience needed beyond organic chemistry.
+We are always looking for new students who are enthusiastic about research in organic chemistry. Email Prof. Cannon with a little about yourself and the courses you've taken.
 :::
 [Email Prof. Cannon](mailto:jcannon@oxy.edu){.btn-light-cta}
 :::
