@@ -10,7 +10,7 @@ listing:
     sort: false
 ---
 
-Occidental College undergraduate coauthors are underlined. This list updates automatically from ORCID.
+Occidental College undergraduate coauthors are underlined.
 
 ::: {#pubs}
 :::
