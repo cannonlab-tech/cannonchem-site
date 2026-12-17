@@ -14,11 +14,14 @@ aliases:
 :::
 :::
 
+## Biosketch
+
+Jeff graduated from Occidental College *magna cum laude* with honors where he worked with Prof. Donald Deardorff. He then moved to UC Irvine where he worked with Prof. Larry Overman on catalysis and total synthesis projects to earn his Ph.D. in 2012. After two years as an NIH postdoctoral fellow in the laboratory of Nobel laureate Prof. Robert Grubbs, Jeff returned to his alma mater as a professor specializing in organic chemistry. Jeff teaches introductory organic chemistry as well as advanced classes in organic synthesis and physical organic chemistry. His research interests are centered around new methods for the stereoselective formation of carbon-carbon bonds. Outside of lab, Jeff enjoys long-distance cycling.
+
 ## Academic positions
 
 | Position | Institution | Years |
 | --- | --- | --- |
-| Chair, Department of Chemistry | Occidental College | 2026–present |
 | Associate Professor of Chemistry | Occidental College | 2020–present |
 | Assistant Professor of Chemistry | Occidental College | 2014–2020 |
 | Adjunct Professor of Chemistry | Occidental College | 2013–2014 |
@@ -35,10 +38,6 @@ Dissertation: *Investigation of the Scope and Mechanism of the Palladium-Catalyz
 B.A. in Chemistry with Honors, *magna cum laude*, 2007  
 Minors in Music and Japanese Studies  
 Advisor: Donald R. Deardorff
-
-## Biosketch
-
-Jeff graduated from Occidental College *magna cum laude* with honors where he worked with Prof. Donald Deardorff. He then moved to UC Irvine where he worked with Prof. Larry Overman on catalysis and total synthesis projects to earn his Ph.D. in 2012. After two years as an NIH postdoctoral fellow in the laboratory of Nobel laureate Prof. Robert Grubbs, Jeff returned to his alma mater as a professor specializing in organic chemistry. Jeff teaches introductory organic chemistry as well as advanced classes in organic synthesis and physical organic chemistry. His research interests are centered around new methods for the stereoselective formation of carbon-carbon bonds. Outside of lab, Jeff enjoys long-distance cycling.
 
 ## Honors and grants
 
